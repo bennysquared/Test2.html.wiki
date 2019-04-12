@@ -18,3 +18,4 @@ Scrum 1
 - Brainstorm Ideas 
 - Social Media Name 
 - User Story Completion 
+

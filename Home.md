@@ -14,3 +14,5 @@ Scrum 1
 
 - Begin Planning Website
 - Brainstorm Ideas 
+- Social Media Name 
+- User Story Completion 

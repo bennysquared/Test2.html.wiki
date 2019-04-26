@@ -7,7 +7,7 @@
 1. Logo was updated
 
 **Blocking Issues**
-We were unable to login to google which caused some problems 
+* We were unable to login to google which caused some problems 
 
 **Thoughts for next class**
-We have to work harder in class and try to complete our goals
+* We have to work harder in class and try to complete our goals

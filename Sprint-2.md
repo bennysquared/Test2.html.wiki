@@ -10,4 +10,4 @@ As a parent, I don't want my child being exposed to inappropriate language.
 
 As a shopper, I would like to heart an item that I am interested in.
 
-more aesthetically pleasing 
+As a shopper, I want the website to look nice and aesthetically pleasing. 

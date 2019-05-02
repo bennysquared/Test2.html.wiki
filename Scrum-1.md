@@ -1,7 +1,6 @@
 **Objectives**
-1. Complete MyPage
-2. Create a wiki
-3. Update logo 
+1. Make sure the upload picture feature works
+2. Let users log in using their Google accounts  
 
 **Accomplishments** 
 1. Logo was updated

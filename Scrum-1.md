@@ -4,6 +4,7 @@
 
 **Accomplishments** 
 1. Logo was updated
+2. Users were able to log in
 
 **Blocking Issues**
 * We were unable to login to google which caused some problems 
